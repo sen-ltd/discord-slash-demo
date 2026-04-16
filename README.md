@@ -132,3 +132,10 @@ That's the whole thing. No dependencies, no magic.
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/discord-slash-demo/
+- 📝 dev.to: https://dev.to/sendotltd/discord-slash-commands-without-an-sdk-ed25519-in-250-lines-of-typescript-208l
+<!-- /sen-publish:links -->
